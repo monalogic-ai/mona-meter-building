@@ -42,9 +42,12 @@
 ## 6. כלי עזר, כמו שהוא
 
 1. הקיט הוא כלי עזר. הוא אינו מחליף איש מקצוע.
-2. המשתמש בודק ומאשר כל כמות לפני שמסתמכים עליה.
-3. הקיט ניתן כמו שהוא, בלי אחריות מכל סוג: לא לדיוק התוצאות, לא להתאמה לעבודה מסוימת ולא לפעולה בלי תקלות.
-4. במידה המרבית שהדין מתיר, מונהלוג׳יק אינה אחראית לנזק שנגרם משימוש בקיט או מהסתמכות על תוצר שלו.
+2. הקיט הוא חבילת סקילים. הוא פועל באמצעות בינה מלאכותית, בסביבת העבודה שהמשתמש בחר.
+3. התוצאות תלויות גם בבינה הזאת. הן יכולות להשתנות בין גרסה לגרסה שלה.
+4. בינה מלאכותית יכולה לטעות. גם מונה יכולה לטעות: למדוד לא נכון, לא לזהות פרט בתוכנית או להבין סעיף אחרת ממה שהתכוונתם.
+5. המשתמש בודק ומאשר כל כמות לפני שמסתמכים עליה.
+6. הקיט ניתן כמו שהוא, בלי אחריות מכל סוג: לא לדיוק התוצאות, לא להתאמה לעבודה מסוימת ולא לפעולה בלי תקלות.
+7. במידה המרבית שהדין מתיר, מונהלוג׳יק אינה אחראית לנזק שנגרם משימוש בקיט או מהסתמכות על תוצר שלו.
 
 ## 7. רכיבים של אחרים
 
@@ -71,4 +74,5 @@ The Hebrew text above is the binding text.
 - You can use the kit for free, also in paid work.
 - You must not sell the kit, a part of the kit, or a changed version of the kit.
 - If you distribute a changed version, distribute it for free, with this license, under a different name.
-- The kit is a help tool. It comes as it is, without warranty. The user checks and approves each quantity.
+- The kit is a help tool. It works through an AI model, and an AI model can make mistakes. The user checks and approves each quantity.
+- The kit comes as it is, without warranty.
