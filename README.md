@@ -100,12 +100,12 @@
 
 ## התקנת הסקילים דרך Skills.sh
 
-שני הסקילים מחברים את Codex ואת Claude Code למדריך הקיט המותקן אצלכם. [התקינו את הקיט לחלונות](#התקנה) כדי למדוד ולהפיק קבצים. התקנת הסקילים דרך Skills.sh היא אפשרות נוספת לשימוש בקיט.
+[שני הסקילים של מונה ב־Skills.sh](https://www.skills.sh/monalogic-ai/mona-meter-building) מחברים את Codex ואת Claude Code למדריך הקיט המותקן אצלכם. [התקינו את הקיט לחלונות](#התקנה) כדי למדוד ולהפיק קבצים. התקנת הסקילים דרך Skills.sh היא אפשרות נוספת לשימוש בקיט.
 
 | סקיל | מה אפשר לבקש |
 |---|---|
-| [מונה מטר לבניין](skills/mona-meter-building/SKILL.md) | מדדי את התוכניות והכיני טיוטת כתב כמויות עם מקור לכל מדידה. |
-| [בדיקת מוטות זיון](skills/mona-rebar-review/SKILL.md) | בדקי את רשימת מוטות הזיון מול התוכניות ורכזי סתירות בטופס למתכנן. |
+| [מונה מטר לבניין](https://www.skills.sh/monalogic-ai/mona-meter-building/mona-meter-building) | מדדי את התוכניות והכיני טיוטת כתב כמויות עם מקור לכל מדידה. |
+| [בדיקת מוטות זיון](https://www.skills.sh/monalogic-ai/mona-meter-building/mona-rebar-review) | בדקי את רשימת מוטות הזיון מול התוכניות ורכזי סתירות בטופס למתכנן. |
 
 להתקנה בפרויקט פתחו מסוף בתיקיית העבודה שבה משתמשים ב־Codex או ב־Claude Code. נדרשת גרסת Node.js מתאימה לכלי [Skills.sh](https://skills.sh/docs/cli). הפעילו את הפקודה ובחרו את הסקילים ואת סביבת העבודה.
 
@@ -113,7 +113,7 @@
 npx skills add monalogic-ai/mona-meter-building
 ```
 
-פתחו שיחה חדשה בתיקיית הנתונים או הפרויקט וכתבו בעברית מה תרצו לבדוק. לבחירה מפורשת ב־Codex הקלידו `$mona-meter-building` או `$mona-rebar-review`.
+פתחו שיחה חדשה באותה תיקיית נתונים או פרויקט וכתבו בעברית מה תרצו לבדוק. לבחירה מפורשת ב־Codex הקלידו `$mona-meter-building` או `$mona-rebar-review`.
 
 ## הקבצים שלכם
 
