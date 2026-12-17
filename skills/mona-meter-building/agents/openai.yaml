@@ -1,0 +1,4 @@
+interface:
+  display_name: "מונה מטר לבניין"
+  short_description: "מדידת תוכניות בנייה והפקת כתב כמויות לפי פרקים וסעיפים"
+  default_prompt: "השתמשי ב־$mona-meter-building למדידת התוכניות ולהפקת טיוטת כתב כמויות."
